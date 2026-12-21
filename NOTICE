@@ -1,0 +1,29 @@
+This repository combines two sources.
+
+1. Files from the Tiny Tapeout Verilog project template
+   (https://github.com/TinyTapeout/ttsky-verilog-template, commit
+   9b7c4c5441c83268b3e53596b471a4e92a3e2ab5), used under the Apache License,
+   Version 2.0; its text is in LICENSE-tinytapeout-template.  They are
+   unchanged copies:
+
+     .devcontainer/Dockerfile
+     .devcontainer/copy_tt_support_tools.sh
+     .devcontainer/devcontainer.json
+     .github/workflows/docs.yaml
+     .github/workflows/fpga.yaml
+     .github/workflows/gds.yaml
+     .gitignore
+     .vscode/extensions.json
+     .vscode/settings.json
+     src/config.json
+
+   The template's src/project.v, test/test.py, test/requirements.txt,
+   test/tb.gtkw, test/README.md, info.yaml, docs/info.md, README.md and
+   .github/workflows/test.yaml are not used; this project's own files take
+   their place.
+
+2. Everything else is this project's own work under the MIT License (LICENSE):
+   the files listed in PROVENANCE.sha256 are generated from the
+   coding-adventures repository (see PROVENANCE), and README.md, NOTICE,
+   PROVENANCE, PROVENANCE.sha256, checks/ and .github/workflows/checks.yaml
+   are written for this repository.

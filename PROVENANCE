@@ -1,0 +1,11 @@
+# Where the generated files of this repository come from.
+#
+# Every file listed in PROVENANCE.sha256 is written by the ingot4-tt-package
+# generator in the coding-adventures repository, which is the source of truth.
+# Do not edit those files here: change the generator there and sync again.
+# The checks workflow (.github/workflows/checks.yaml) verifies the hashes and
+# regenerates the files from the commit below to confirm they match.
+source_repository=https://github.com/adhithyan15/coding-adventures
+source_commit=51f0caa453d1202fa005ce733c64a13d164493f1
+source_ref=claude/ingot4-tt-package
+generator=code/programs/rust/ingot4-tt-package

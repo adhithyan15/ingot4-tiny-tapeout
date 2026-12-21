@@ -1,0 +1,6 @@
+# Verilator -Wall warnings this design is allowed to have: "CODE file 'signal'".
+# Anything else, or any of these going missing, fails the lint check.
+# Both are unused internal nets of the generated core: outputs of gates the
+# netlist generator emits but nothing reads.  They do not change behaviour.
+UNUSEDSIGNAL src/ingot4_top_w8.v '#712'
+UNUSEDSIGNAL src/ingot4_top_w8.v '#767'
