@@ -39,7 +39,7 @@ if ! git -C "$src" fetch -q --filter=tree:0 origin "refs/heads/$ref:refs/remotes
   fi
 fi
 git -C "$src" sparse-checkout set --cone code/packages/rust "$gen" code/specs/data/ingot4
-git -C "$src" checkout -q FETCH_HEAD
+git -C "$src" checkout -q "$commit"
 
 # Copy exactly the listed files into an empty directory and let the generator
 # compare.  `check` rejects missing, different and extra files.
