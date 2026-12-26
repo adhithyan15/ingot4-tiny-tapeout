@@ -8,9 +8,9 @@ packages it as a [Tiny Tapeout](https://tinytapeout.com) project.
 - **What the chip does and how to drive it:** [docs/info.md](docs/info.md).
 - **Pin assignments:** [info.yaml](info.yaml).
 
-**Status: not submitted.** Some fields are still marked `OWNER-TODO` and must
-be filled in before submission (see [Before submission](#before-submission)).
-The tile count is provisional until the hardening run reports the real area.
+**Status: not submitted.** The tile count and the ROM clock condition are
+still marked `OWNER-TODO` (see [Before submission](#before-submission)). The
+tile count is provisional until the hardening run reports the real area.
 
 ## This is a mirror
 
@@ -87,16 +87,13 @@ Two things are not covered by any check yet:
 
 These steps are for the owner:
 
-1. **Fill in the `OWNER-TODO` fields in the generator in coding-adventures,
-   then sync.** The fields are:
-   - author;
-   - Discord handle (optional);
-   - the copyright holder in `LICENSE`;
-   - a unique `tt_um_` top-module name.
-2. **Confirm the tile count** once the `gds` workflow has reported the area.
+1. **Confirm the tile count** once the `gds` workflow has reported the area.
+2. **Confirm the ROM clock condition** (`clock_hz` in `info.yaml`).
 3. **Enable GitHub Pages** for the results page (see the
    [Tiny Tapeout FAQ](https://tinytapeout.com/faq/)).
 4. **Submit** through the Tiny Tapeout site.
+
+Change `OWNER-TODO` fields in the generator in coding-adventures, then sync.
 
 ## Licence
 

@@ -9,8 +9,8 @@ out=$(mktemp)
 trap 'rm -f "$out"' EXIT
 verilator --version
 # Verilator exits non-zero when there are warnings; the comparison below decides.
-verilator --lint-only -Wall --top-module tt_um_ingot4 \
-  src/ingot4_top_w8.v src/tt_um_ingot4.v >"$out" 2>&1 || true
+verilator --lint-only -Wall --top-module tt_um_adhithyan15_ingot4 \
+  src/ingot4_top_w8.v src/tt_um_adhithyan15_ingot4.v >"$out" 2>&1 || true
 if grep -q '^%Error-' "$out"; then
   cat "$out"
   echo "lint: Verilator reported an error"

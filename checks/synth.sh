@@ -18,8 +18,8 @@ ALLOWED_FLOPS='^\$_(DFF_PN0_|DFF_PN1_|DFFE_PN0P_|DFFE_PN1P_)$'
 stat=$(mktemp)
 trap 'rm -f "$stat"' EXIT
 yosys -V
-yosys -q -p "read_verilog src/ingot4_top_w8.v src/tt_um_ingot4.v; \
-  hierarchy -check -top tt_um_ingot4; proc; flatten; opt; techmap; opt; \
+yosys -q -p "read_verilog src/ingot4_top_w8.v src/tt_um_adhithyan15_ingot4.v; \
+  hierarchy -check -top tt_um_adhithyan15_ingot4; proc; flatten; opt; techmap; opt; \
   check -assert; tee -q -o $stat stat -json"
 # The JSON form of `stat`, read with jq: steadier across Yosys versions than
 # the text table.

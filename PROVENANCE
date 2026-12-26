@@ -6,6 +6,6 @@
 # The checks workflow (.github/workflows/checks.yaml) verifies the hashes and
 # regenerates the files from the commit below to confirm they match.
 source_repository=https://github.com/adhithyan15/coding-adventures
-source_commit=7c0969ea8d7586f54adbf86af20167eb28e733b8
+source_commit=5d138612b44940bd7fe87aa9ca2c111c79c9914a
 source_ref=main
 generator=code/programs/rust/ingot4-tt-package
