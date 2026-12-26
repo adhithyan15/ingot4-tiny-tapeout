@@ -9,9 +9,9 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           submodules: recursive
 
       - name: Build docs
-        uses: TinyTapeout/tt-gds-action/docs@ttsky27a
+        uses: TinyTapeout/tt-gds-action/docs@cb8b42247b1281559588339aa31dc0229e10a273 # ttsky27a
