@@ -17,7 +17,8 @@
 
   "//": "CLOCK_PERIOD - Increase this in case you are getting setup time violations.",
   "//": "The value is in nanoseconds, so 20ns == 50MHz.",
-  "CLOCK_PERIOD": 20,
+  "//": "25 MHz: the tt-gds-action toolchain upgrade left 4 I/O paths failing setup at the ss corners at 20 ns; the design runs at 1 kHz (info.yaml), so 40 ns leaves margin.",
+  "CLOCK_PERIOD": 40,
 
   "//": "Hold slack margin - Increase them in case you are getting hold violations.",
   "PL_RESIZER_HOLD_SLACK_MARGIN": 0.1,

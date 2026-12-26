@@ -12,6 +12,11 @@ packages it as a [Tiny Tapeout](https://tinytapeout.com) project.
 still marked `OWNER-TODO` (see [Before submission](#before-submission)). The
 tile count is provisional until the hardening run reports the real area.
 
+Timing is targeted at 25 MHz (`CLOCK_PERIOD` 40 ns in
+[src/config.json](src/config.json)); the design is documented at 1 kHz
+([info.yaml](info.yaml)). The `gds` workflow has yet to be confirmed green
+on CI with this target.
+
 ## This is a mirror
 
 The source of truth is the
@@ -27,10 +32,10 @@ coding-adventures, then sync. Each sync commit says
 
 ### Where the other files come from
 
-- **From the Tiny Tapeout template, unchanged.** These are the `gds`, `docs`
-  and `fpga` workflows, `src/config.json`, `.devcontainer/` and `.vscode/`.
-  They are under the Apache License 2.0, with the template commit named in
-  [NOTICE](NOTICE).
+- **From the Tiny Tapeout template.** The `gds`, `docs` and `fpga` workflows,
+  `.devcontainer/` and `.vscode/` are unchanged. `src/config.json` is modified:
+  `CLOCK_PERIOD` is 40 instead of 20. All of these are under the Apache
+  License 2.0, with the template commit named in [NOTICE](NOTICE).
 - **Written for this repository.** These are this README, `NOTICE`,
   `PROVENANCE`, `checks/` and the `checks` workflow.
 
@@ -87,11 +92,12 @@ Two things are not covered by any check yet:
 
 These steps are for the owner:
 
-1. **Confirm the tile count** once the `gds` workflow has reported the area.
-2. **Confirm the ROM clock condition** (`clock_hz` in `info.yaml`).
-3. **Enable GitHub Pages** for the results page (see the
+1. **Confirm the `gds` workflow is green** with the 25 MHz timing target.
+2. **Confirm the tile count** once the `gds` workflow has reported the area.
+3. **Confirm the ROM clock condition** (`clock_hz` in `info.yaml`).
+4. **Enable GitHub Pages** for the results page (see the
    [Tiny Tapeout FAQ](https://tinytapeout.com/faq/)).
-4. **Submit** through the Tiny Tapeout site.
+5. **Submit** through the Tiny Tapeout site.
 
 Change `OWNER-TODO` fields in the generator in coding-adventures, then sync.
 

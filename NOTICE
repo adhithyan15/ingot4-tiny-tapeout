@@ -3,7 +3,7 @@ This repository combines two sources.
 1. Files from the Tiny Tapeout Verilog project template
    (https://github.com/TinyTapeout/ttsky-verilog-template, commit
    9b7c4c5441c83268b3e53596b471a4e92a3e2ab5), used under the Apache License,
-   Version 2.0; its text is in LICENSE-tinytapeout-template.  They are
+   Version 2.0; its text is in LICENSE-tinytapeout-template.  These are
    unchanged copies:
 
      .devcontainer/Dockerfile
@@ -15,7 +15,11 @@ This repository combines two sources.
      .gitignore
      .vscode/extensions.json
      .vscode/settings.json
-     src/config.json
+
+   This file has been modified from the template:
+
+     src/config.json  (CLOCK_PERIOD changed from 20 to 40, with a comment
+                       giving the reason)
 
    The template's src/project.v, test/test.py, test/requirements.txt,
    test/tb.gtkw, test/README.md, info.yaml, docs/info.md, README.md and
